@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homeplus Loan Application</title>
+    <a href="index.html" style="display: inline-block; text-decoration: none; background-color: #1E6B7B; color: #FFFFFF; padding: 0.45rem 0.9rem; border-radius: 6px; font-weight: bold;">&larr; Back to Homepage</a>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px auto;
+            max-width: 1000px;
+            color: #1a1a1a;}
+        .header-container {
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;}
+        .bank-title {
+            color: #8B0000;
+            font-size: 26px;
+            font-weight: bold;
+            margin: 0;
+            letter-spacing: 1px;}
+        .form-title {
+            color: #333333;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 5px 0 0 0;}
+        .form-subtitle {
+            color: #666666;
+            font-size: 13px;
+            margin: 2px 0 0 0;}
+        fieldset {
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            padding: 12px;}
+        legend {
+            font-weight: bold;
+            font-size: 13px;
+            color: #ffffff;
+            background-color: #8B0000;
+            padding: 4px 10px;
+            text-transform: uppercase;}
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 5px;
+            font-size: 11px;}
+        th, td {
+            border: 1px solid #888888;
+            padding: 6px;
+            vertical-align: top;
+            text-align: left;}
+        th {
+            background-color: #f2f2f2;
+            color: #000000;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 10px;}
+        label {
+            font-size: 11px;
+            color: #222222;}
+
+        input[type="text"], 
+        input[type="number"], 
+        input[type="date"], 
+        input[type="email"], 
+        input[type="tel"] {
+            width: 96%;
+            padding: 4px;
+            margin-top: 3px;
+            border: 1px solid #999999;
+            font-size: 11px;
+            box-sizing: border-box;}
+        input[type="text"]:focus, 
+        input[type="number"]:focus, 
+        input[type="date"]:focus, 
+        input[type="email"]:focus, 
+        input[type="tel"]:focus {
+            border-color: #8B0000;
+            outline: none;}
+        .section-label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 4px;}
+    </style>
+</head>
+
+<body>
+    <form>
+        <div class="header-container">
+            <table style="border: none; margin: 0;">
+                <tr style="border: none;">
+                    <td style="border: none; width: 50%;">
+                        <h1 class="bank-title"><i>CHINABANK</i></h1>
+                        <span style="font-size: 10px; color: #555;">Since 1920</span>
+                    </td>
+                    <td style="border: none; width: 50%; text-align: right;">
+                        <h2 class="form-title">HOMEPLUS LOAN APPLICATION</h2>
+                        <p class="form-subtitle">For Partnerships and Corporations</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <fieldset>
+            <legend>Application Details</legend>
+            <table>
+                <tr>
+                    <td style="width: 25%;"><span class="section-label">Application Date:</span><input type="date" name="application_date"></td>
+                    <td style="width: 25%;"><span class="section-label">Application ID:</span><input type="text" name="application_id" maxlength="20"></td>
+                    <td style="width: 25%;"><span class="section-label">Generating Unit:</span><input type="text" name="generating_unit" maxlength="50"></td>
+                    <td style="width: 25%;"><span class="section-label">Account/Marketing Officer:</span><input type="text" name="marketing_officer" maxlength="50"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><span class="section-label">CIF No.:</span><input type="text" name="cif_no" maxlength="20"></td>
+                    <td colspan="2" style="vertical-align: middle;">
+                        <label><input type="checkbox" name="not_cbc_customer"> Not a CBC Customer upon Application Date</label>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Loan Details</legend>
+            <table>
+                <tr>
+                    <td rowspan="6" style="width: 40%;">
+                        <span class="section-label">PURPOSE OF LOAN</span><br>
+                        <label><input type="checkbox" name="purpose_acquisition"> <b>Acquisition</b></label><br>
+                        <label><input type="radio" name="acquisition_sub" value="lot"> Lot</label>
+                        <label><input type="radio" name="acquisition_sub" value="house"> House</label><br>
+                        <label><input type="radio" name="acquisition_sub" value="townhouse"> Townhouse</label>
+                        <label><input type="radio" name="acquisition_sub" value="condominium"> Condominium</label><br><br>
+                        
+                        <label><input type="checkbox" name="purpose_construction"> <b>Construction</b></label><br>
+                        <label><input type="radio" name="construction_sub" value="house"> House</label>
+                        <label><input type="radio" name="construction_sub" value="apartment"> Apartment</label><br>
+                        <label><input type="radio" name="construction_sub" value="townhouse"> Townhouse</label>
+                        <label><input type="radio" name="construction_sub" value="dormitory"> Dormitory</label><br><br>
+
+                        <label><input type="checkbox" name="purpose_renovation"> <b>Renovation / Home Improvement</b></label><br>
+                        <label><input type="checkbox" name="purpose_refinancing"> <b>Refinancing</b></label><br>
+                        <label><input type="checkbox" name="purpose_reimbursement"> <b>Reimbursement</b></label><br>
+                        <label><input type="checkbox" name="purpose_others"> <b>Others</b> (please provide details):</label><br>
+                        <input type="text" name="purpose_others_details" maxlength="100">
+                    </td>
+                    <td style="width: 30%;"><b>SELLING PRICE / ESTIMATED COST</b></td>
+                    <td style="width: 30%;">PHP <input type="number" name="selling_price" min="0" step="0.01" style="width: 80%;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><b>Borrower's Equity</b></td>
+                    <td>PHP <input type="number" name="borrowers_equity_1" min="0" step="0.01" style="width: 80%;"></td>
+                </tr>
+                <tr>
+                    <td>PHP <input type="number" name="borrowers_equity_2" min="0" step="0.01" style="width: 80%;"></td>
+                </tr>
+                <tr>
+                    <td rowspan="2"><b>Desired Loan Amount / Monthly Payment</b></td>
+                    <td><b>Loan Amount:</b> PHP <input type="number" name="desired_loan_amount" min="0" step="0.01" style="width: 70%;"></td>
+                </tr>
+                <tr>
+                    <td><b>Monthly Payment:</b> PHP <input type="number" name="desired_monthly_payment" min="0" step="0.01" style="width: 65%;"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="section-label">Rate Fixing (in years):</span>
+                        <label><input type="radio" name="rate_fixing" value="1"> 1</label>
+                        <label><input type="radio" name="rate_fixing" value="2"> 2</label>
+                        <label><input type="radio" name="rate_fixing" value="3"> 3</label>
+                        <label><input type="radio" name="rate_fixing" value="5"> 5</label>
+                        <label><input type="radio" name="rate_fixing" value="10"> 10</label>
+                    </td>
+                    <td>
+                        <span class="section-label">Term (in years):</span>
+                        <input type="number" name="term_years" min="1" max="30">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Borrower's Information</legend>
+            <table>
+                <tr>
+                    <td colspan="3"><span class="section-label">Partnership/Corporate Name:</span><input type="text" name="corporate_name" maxlength="100"></td>
+                    <td><span class="section-label">Trade Name (if applicable):</span><input type="text" name="trade_name" maxlength="100"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="section-label">Type of Organization:</span>
+                        <label><input type="radio" name="type_organization" value="partnership"> Partnership</label><br>
+                        <label><input type="radio" name="type_organization" value="corporation"> Corporation</label>
+                    </td>
+                    <td><span class="section-label">Date of Registration (mm/dd/yyyy):</span><input type="date" name="date_registration"></td>
+                    <td><span class="section-label">Registration No.:</span><input type="text" name="registration_no" maxlength="50"></td>
+                    <td><span class="section-label">% Filipino Ownership:</span><input type="number" name="filipino_ownership" min="0" max="100" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td><span class="section-label">TIN:</span><input type="text" name="tin" maxlength="20"></td>
+                    <td><span class="section-label">SSS/GSIS No.:</span><input type="text" name="sss_gsis_no" maxlength="20"></td>
+                    <td><span class="section-label">E-Mail Address:</span><input type="email" name="email" maxlength="100"></td>
+                    <td><span class="section-label">Website:</span><input type="text" name="website" maxlength="100"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <span class="section-label">Principal Office Address:</span>
+                        <input type="text" name="principal_address" maxlength="255"><br><br>
+                        <label><input type="checkbox" name="principal_owned"> Owned</label>
+                        <label><input type="checkbox" name="principal_leased"> Leased for <input type="number" name="principal_leased_years" min="0" style="width: 50px;"> Years</label>
+                    </td>
+                    <td><span class="section-label">Office Phone No.:</span><input type="tel" name="principal_phone" maxlength="20"></td>
+                    <td><span class="section-label">Fax No.:</span><input type="tel" name="principal_fax" maxlength="20"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <span class="section-label">Branch/Regional Office Address (if applicable):</span>
+                        <input type="text" name="branch_address" maxlength="255"><br><br>
+                        <label><input type="checkbox" name="branch_owned"> Owned</label>
+                        <label><input type="checkbox" name="branch_leased"> Leased for <input type="number" name="branch_leased_years" min="0" style="width: 50px;"> Years</label>
+                    </td>
+                    <td><span class="section-label">Office Phone No.:</span><input type="tel" name="branch_phone" maxlength="20"></td>
+                    <td><span class="section-label">Fax No.:</span><input type="tel" name="branch_fax" maxlength="20"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <span class="section-label">Principal Place of Operation:</span>
+                        <label><input type="checkbox" name="place_principal_office"> Principal Office Address</label><br>
+                        <label><input type="checkbox" name="place_branch_office"> Branch / Regional Office Address</label><br>
+                        <label><input type="checkbox" name="place_others"> Others:</label> <input type="text" name="place_others_text" maxlength="100" style="width: 70%;">
+                    </td>
+                    <td colspan="2">
+                        <span class="section-label">Source(s) of Funds:</span>
+                        <label><input type="checkbox" name="funds_business"> Business</label>
+                        <label><input type="checkbox" name="funds_commission"> Commission</label>
+                        <label><input type="checkbox" name="funds_dividend"> Dividend</label><br>
+                        <label><input type="checkbox" name="funds_interest"> Interest</label>
+                        <label><input type="checkbox" name="funds_gifts"> Gifts/Donations</label><br>
+                        <label><input type="checkbox" name="funds_others"> Others:</label> <input type="text" name="funds_others_text" maxlength="100" style="width: 70%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"><span class="section-label">Contact Person:</span><input type="text" name="contact_person" maxlength="100"></td>
+                    <td><span class="section-label">Position:</span><input type="text" name="contact_position" maxlength="50"></td>
+                    <td><span class="section-label">Major Industry / Contact No.:</span><input type="text" name="major_industry" maxlength="100"><input type="tel" name="contact_numbers" maxlength="50"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Capitalization</legend>
+            <table>
+                <tr>
+                    <th>Authorized Capital</th>
+                    <th>Par Value of Shares</th>
+                    <th>Number of Shares (Authorized)</th>
+                    <th>Subscribed Capital</th>
+                    <th>Paid-Up Capital</th>
+                </tr>
+                <tr>
+                    <td><input type="number" name="authorized_capital" min="0" step="0.01"></td>
+                    <td><input type="number" name="par_value_shares" min="0" step="0.01"></td>
+                    <td><input type="number" name="number_of_shares" min="0"></td>
+                    <td><input type="number" name="subscribed_capital" min="0" step="0.01"></td>
+                    <td><input type="number" name="paid_up_capital" min="0" step="0.01"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Management</legend>
+            <table>
+                <tr>
+                    <th style="width: 35%;">KEY OFFICERS</th>
+                    <th style="width: 15%;">POSITION</th>
+                    <th style="width: 35%;">KEY OFFICERS</th>
+                    <th style="width: 15%;">POSITION</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="officer1_name" maxlength="100"></td>
+                    <td><input type="text" name="officer1_position" maxlength="50"></td>
+                    <td><input type="text" name="officer2_name" maxlength="100"></td>
+                    <td><input type="text" name="officer2_position" maxlength="50"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="officer3_name" maxlength="100"></td>
+                    <td><input type="text" name="officer3_position" maxlength="50"></td>
+                    <td><input type="text" name="officer4_name" maxlength="100"></td>
+                    <td><input type="text" name="officer4_position" maxlength="50"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Ownership Composition</legend>
+            <table>
+                <tr>
+                    <th>OWNERS/MAJOR STOCKHOLDERS</th>
+                    <th>RESIDENCE ADDRESS</th>
+                    <th>POSITION</th>
+                    <th>CITIZENSHIP</th>
+                    <th>AMOUNT OWNED</th>
+                    <th>% OWNED</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="owner1_name" maxlength="100"></td>
+                    <td><input type="text" name="owner1_address" maxlength="255"></td>
+                    <td><input type="text" name="owner1_position" maxlength="50"></td>
+                    <td><input type="text" name="owner1_citizenship" maxlength="50"></td>
+                    <td><input type="number" name="owner1_amount" min="0" step="0.01"></td>
+                    <td><input type="number" name="owner1_percent" min="0" max="100" step="0.01" style="width: 50px;">%</td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="owner2_name" maxlength="100"></td>
+                    <td><input type="text" name="owner2_address" maxlength="255"></td>
+                    <td><input type="text" name="owner2_position" maxlength="50"></td>
+                    <td><input type="text" name="owner2_citizenship" maxlength="50"></td>
+                    <td><input type="number" name="owner2_amount" min="0" step="0.01"></td>
+                    <td><input type="number" name="owner2_percent" min="0" max="100" step="0.01" style="width: 50px;">%</td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Collateral</legend>
+            <table>
+                <tr>
+                    <th>PROPERTY ADDRESS / LOCATION</th>
+                    <th>TCT / CCT NO.</th>
+                    <th>LOT / FLOOR AREA</th>
+                    <th>LIEN</th>
+                    <th>PROPERTY TYPE[cite: 1]</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="collateral_address" maxlength="255"></td>
+                    <td><input type="text" name="tct_cct_no" maxlength="50"></td>
+                    <td><input type="text" name="lot_floor_area" maxlength="50"></td>
+                    <td><input type="text" name="lien" maxlength="50"></td>
+                    <td>
+                        <label><input type="radio" name="property_type" value="residential"> Residential</label><br>
+                        <label><input type="radio" name="property_type" value="commercial"> Commercial</label>
+                    </td>
+                </tr>
+                <tr>
+                    <th>TYPE OF IMPROVEMENT</th>
+                    <th>STOREY(S)</th>
+                    <th>FLOOR AREA</th>
+                    <th>YEAR BUILT</th>
+                    <th></th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="improvement_type" maxlength="100"></td>
+                    <td><input type="number" name="storeys" min="1" style="width: 50px;"></td>
+                    <td><input type="text" name="improvement_floor_area" maxlength="50"></td>
+                    <td><input type="number" name="year_built" min="1900" max="2026"></td>
+                    <td></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Co-Borrower's Information</legend>
+                    <p style="font-style: italic; margin-top: 0; color: #555;">(Kindly accomplish a separate Application Form.)</p>
+            <table> 
+                <tr>
+                    <td style="width: 60%;">
+                        <span class="section-label">Name (Last Name, First Name, Middle Name for Individual; Business Name for Partnership/Corporation):</span>
+                        <input type="text" name="co_borrower_name" maxlength="150">
+                    </td>
+                    <td style="width: 40%;">
+                        <span class="section-label">CIF No.:</span>
+                        <input type="text" name="co_borrower_cif" maxlength="20"><br><br>
+                        <label><input type="checkbox" name="co_borrower_not_cbc"> Not a CBC Customer upon Application Date</label>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
